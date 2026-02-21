@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/FFTtest.dir/src/C++/ffttest.cc.o CMakeFiles/FFTtest.dir/src/C++/main.cc.o -o FFTtest  -lfftw3 
